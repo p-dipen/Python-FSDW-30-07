@@ -1,0 +1,60 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: block;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3498db; /* A nice "AWS" blue accent */
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+h2 {
+    color: #7f8c8d;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    color: #34495e;
+    font-weight: 500;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #ecf0f1;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 4px;
+    color: #2980b9;
+    font-family: 'Courier New', Courier, monospace; /* Monospace for tech feel */
+    font-weight: bold;
+}
+
+.image-header img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 2px solid #38bdf8; /* Blue accent line */
+}

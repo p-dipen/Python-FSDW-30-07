@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinja2 Example</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+    <script type="text/javascript" src="{{ url_for('static', filename='js/hello.js') }}"></script>
+</head>
+{# <!-- 
+{{ }} - Print/Output
+{% %} - Logic (if, for)
+{# #}{# - Comment--> #}
+
+<body>
+    <div class="image-header">
+        <img src="{{ url_for('static', filename='images/hacker.jpg')}}" alt="Profile Banner" />
+    </div>
+    <div class="container">
+        <h1>Hello {{ name }}</h1>
+        <h2>Role: {{ role }}</h2>
+        {# This is comment #}
+        {% if role == "software engineer" %}
+        <p>You are a backend dev</p>
+        {% else %}
+        <p>You are learning Flask</p>
+        {% endif %}
+        <ul>
+            {% for skill in skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+        {% set total = 10 * 7 %}
+        <p>Total : {{ total }}</p>
+        <button onclick="hello()">Hello</button>
+    </div>
+</body>
+
+</html>
