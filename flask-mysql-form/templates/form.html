@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Page</title>
+</head>
+
+<body>
+    <h1>User Form</h1>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <ul>
+        {% for category, msg in messages %}
+        <li style="color:red;"><strong>{{category}}</strong>: {{msg}}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% endwith %}
+    <form method="POST" action="/submit">
+        <input name="full_name" placeholder="Full Name" required><br><br>
+        <input name="email" placeholder="Email" type="email" required><br><br>
+        <input name="phone" placeholder="phone"><br><br>
+        <input name="address" placeholder="address"><br><br>
+        <input name="city" placeholder="city"><br><br>
+        <input name="state" placeholder="state"><br><br>
+        <input name="country" placeholder="country"><br><br>
+        <input name="postal_code" placeholder="postal_code" maxlength="6" required patter="[A-Za-z0-9]{6}"><br><br>
+        <select name="gender" required>
+            <option value="" disabled>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select><br><br>
+        <input name="date_of_birth" type="date" required><br><br>
+        <button type="submit">Submit form</button>
+    </form>
+
+
+</body>
+
+</html>
